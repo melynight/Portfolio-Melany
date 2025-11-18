@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-melany",
+  "version": "1.0.0",
+  "description": "Portfolio con panel de administrador",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "ver-bd": "node ver-bd.js"
+  },
+  "keywords": ["portfolio", "admin"],
+  "author": "Melany",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

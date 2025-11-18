@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+data.json
+portfolio.db
+portfolio.db-shm
+portfolio.db-wal
+.env
+*.log
