@@ -2,7 +2,9 @@ const express = require('express');
 const cors = require('cors');
 const fs = require('fs').promises;
 const path = require('path');
-const { getProyectos, saveProyectos, deleteProyecto } = require('./database');
+// Usar PostgreSQL en producción, SQLite en desarrollo
+const dbModule = process.env.DATABASE_URL ? './database-postgres' : './database';
+const { getProyectos, saveProyectos, deleteProyecto } = require(dbModule);
 
 const app = express();
 const PORT = process.env.PORT || 3000;

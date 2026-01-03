@@ -1,7 +1,7 @@
 // Configuración del administrador
 const ADMIN_CONFIG = {
     pin: '1234',
-    apiUrl: 'http://localhost:3000/api'
+    apiUrl: window.location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api'
 };
 
 let isEditMode = false;
